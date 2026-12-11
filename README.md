@@ -47,14 +47,13 @@ from itertools import combinations
 def generate_candidates(dataset, k):
 
 
-    /WRITE YOUR CODE HERE/
 
 
 #Function to perform GSP algorithm
 def gsp(dataset, min_support):
 
 
-  /WRITE YOUR CODE HERE/
+ 
 
 
 #Example dataset for each category
