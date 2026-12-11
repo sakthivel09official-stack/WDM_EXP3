@@ -1,5 +1,7 @@
 ### EX3 Implementation of GSP Algorithm In Python
-### DATE: 
+NAME:SAKTHIVEL B
+
+REG NO:212225230240
 ### AIM: To implement GSP Algorithm In Python.
 ### Description:
 The Generalized Sequential Pattern (GSP) algorithm is a data mining technique used for discovering frequent patterns within a sequence database. It operates by identifying sequences that frequently occur together. GSP works by employing a depth-first search strategy to explore and extract frequent patterns efficiently.
@@ -102,6 +104,7 @@ else:
  print("No frequent sequential patterns found in Party Wear.")
 ```
 ### Output:
+<img width="1413" height="347" alt="image" src="https://github.com/user-attachments/assets/42d67528-f69c-4cd6-b38b-4930bcb50a00" />
 
 ### Visualization:
 ```python
@@ -130,6 +133,12 @@ visualize_patterns_line(bottom_wear_result, 'Bottom Wear')
 visualize_patterns_line(party_wear_result, 'Party Wear')
 ```
 ### Output:
+<img width="1105" height="654" alt="image" src="https://github.com/user-attachments/assets/c598c1d6-e87f-4f39-b1a5-67c332294239" />
+<img width="502" height="18" alt="image" src="https://github.com/user-attachments/assets/fca42f7c-d7d6-427c-a1b7-b1202d3bd334" />
+<img width="1098" height="650" alt="image" src="https://github.com/user-attachments/assets/70a3703f-b16f-44a0-97f6-a51a14ade459" />
 
 
 ### Result:
+Thus the implementation of the GSP algorithm in python has been successfully executed.
+
+
